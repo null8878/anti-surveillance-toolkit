@@ -100,12 +100,11 @@ Disable an alias immediately if:
 
 ## Advanced: Custom Domain Aliases
 
-If you own a domain (like edwardclark.shop), you can use it with alias services:
+If you own a domain, you can use it with alias services:
 
 1. Add your domain to SimpleLogin/AnonAddy
 2. Add the required DNS records (SPF, DKIM, MX)
 3. Now you can create unlimited aliases at your domain:
-   - `random-string@edwardclark.shop`
    - Every service gets a unique address at YOUR domain
    - If one leaks, you know exactly who sold it
    - You can disable it without affecting other services

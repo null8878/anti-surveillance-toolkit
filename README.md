@@ -172,7 +172,7 @@ See [scripts/dns-setup.sh](scripts/dns-setup.sh)
 
 Blocks tracking at the DNS level before connections are made.
 
-**Your Pi-hole is deployed** at `/home/Server-007/pihole/` — ready to go with a router between your ISP box and network.
+Blocks tracking at the DNS level before connections are made.
 
 ---
 
