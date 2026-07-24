@@ -1,0 +1,83 @@
+# Chrome/Chromium Privacy Launch Flags
+# Use these flags when launching Chrome for maximum privacy
+# Example: chrome --fingerprint-randomization --disable-reading-from-canvas
+
+# === PRIVACY FLAGS ===
+# Disable background networking (telemetry, safe browsing updates, etc.)
+--disable-background-networking
+
+# Disable embedded experience (Google's tracking)
+--disable-embedded-experience
+
+# Disable Google API key tracking
+--disable-google-api-client
+--disable-cloud-import
+
+# Disable Translate (sends pages to Google)
+--disable--translate
+
+# Disable sending usage statistics
+--disable-metrics-service
+--no-default-browser-check
+--no-first-run
+
+# Disable WebRTC IP leak
+--disable-webrtc-multiple-routes
+--disable-webrtc-hw-encoding
+--enforce-webrtc-ip-permission-check
+--force-webrtc-ip-handling-policy=disable_non_proxied_udp
+
+# Disable autofill (prevents profile building)
+--disable-autofill-keyboard-accessory
+--disable-credit-card-autofill
+
+# Disable password manager
+--disable-password-manager
+--disable-password-manager-reauthentication
+
+# Disable safe browsing (sends URLs to Google)
+--disable-safe-browsing
+
+# Disable client ID tracking
+--disable-client-side-phishing-detection
+
+# Disable reporting
+--disable-domain-reliability
+--disable-breakpad
+
+# === FINGERPRINT REDUCTION ===
+# Randomize canvas fingerprint
+--fingerprint-randomization
+
+# Disable Reading from Canvas
+--disable-reading-from-canvas
+
+# Disable Font Rendering Hints (anti-fingerprint)
+--disable-font-subpixel-positioning
+
+# === NETWORK PRIVACY ===
+# DNS over HTTPS
+--host-resolver-rules="MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"
+--dns-over-https=https://1.1.1.1/dns-query
+
+# === SECURITY ===
+# Enforce HTTPS
+--force-https
+
+# Disable file access from file URLs
+--disable-file-system
+--allow-file-access-from-files
+
+# === USAGE ===
+# Launch Chrome with these flags:
+# Linux:
+#   google-chrome --fingerprint-randomization --disable-background-networking ...
+#
+# macOS:
+#   /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --fingerprint-randomization ...
+#
+# Windows:
+#   chrome.exe --fingerprint-randomization --disable-background-networking ...
+#
+# Or create an alias:
+#   alias chrome-private='google-chrome --disable-background-networking --disable-autofill-keyboard-accessory --enforce-webrtc-ip-handling-policy=disable_non_proxied_udp'
