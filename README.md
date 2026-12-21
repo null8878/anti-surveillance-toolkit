@@ -125,6 +125,7 @@ Covers:
 - **Tech Companies**: Google Activity, Facebook Off-Facebook, Amazon Ad Preferences
 
 **Automated alternatives (install separately):**
+- [f*ck data brokers](https://databrokers.dev/) — local open-source request generator and progress tracker; no account required
 - [Vanish](https://github.com/RAMBOXIE/vanish) — scans 210 brokers, guided opt-out, 30-day verify loop
 - [auto-identity-remove](https://github.com/stephenlthorn/auto-identity-remove) — 500+ brokers, CAPTCHA solving, monthly schedule
 - [PrivacyWorm](https://github.com/simonlpaige/privacyworm) — local-first, YAML playbooks, review before submit
